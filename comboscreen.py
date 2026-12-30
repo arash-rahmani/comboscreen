@@ -2,7 +2,7 @@
 
 Input: a plate table with columns well_row, well_col, dose_a, dose_b, signal
 (viability readout, higher = more cells alive). Output: cleaned data, single
-agent dose-response fits, Bliss and HSA excess matrices, bootstrap confidence
+agent dose-response fits, Bliss and HSA excess matrices, confidence
 intervals, and QC flags for plate edge effects and outlier wells.
 
 Runs on synthetic data by default so it can be shared without any lab data.

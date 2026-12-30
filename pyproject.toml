@@ -1,7 +1,7 @@
 [project]
 name = "comboscreen"
 version = "0.1.0"
-description = "Add your description here"
+description = "Analysis of drug combination screens, with intervals checked against known truth on synthetic data"
 requires-python = ">=3.14"
 dependencies = [
     "matplotlib>=3.11.2",
